@@ -1,6 +1,9 @@
 # Magma additional config
 (/home/h4xter/.local/share/nvim/lazy/magma-nvim/rplugin/python3/magma)
+
+
 - In outputchunks.py
+
   def _get_char_pixelsize(self) -> Optional[Tuple[int, int]]:
     import os
 
@@ -29,7 +32,11 @@
     except Exception:
         # Cualquier error → retornar tamaño fijo
         return (8, 16)
+
+  
 - In outputbuffer.py
+
+
           # Open output window
         assert self.display_window is None
         if win_row < win_height:
